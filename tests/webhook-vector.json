@@ -1,0 +1,7 @@
+{
+  "note": "Signed by the XpayZ backend's own webhookSignature(); both SDKs must accept it at time t and refuse it 301 s later.",
+  "secret": "vector-secret",
+  "time": 1793750400,
+  "body": "{\"id\":\"evt_vector\",\"type\":\"payment.confirmed\",\"created\":\"2026-11-03T00:00:00.000Z\",\"mode\":\"sandbox\",\"state_version\":2,\"data\":{\"amount\":\"12.50\"}}",
+  "header": "t=1793750400,v1=22e6554da5b9fa8e8e598909d4f4be1c92f186c72c11f8b2b1396c23e63aac9c"
+}

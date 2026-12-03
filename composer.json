@@ -1,0 +1,14 @@
+{
+  "name": "xpayz/xpayz-php",
+  "description": "XpayZ API client for PHP: checkout sessions, deposit addresses, payments, payouts and webhook signature checks.",
+  "type": "library",
+  "license": "MIT",
+  "version": "0.1.0",
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-hash": "*"
+  },
+  "autoload": { "psr-4": { "XpayZ\\": "src/" } }
+}
