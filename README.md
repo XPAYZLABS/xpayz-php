@@ -3,16 +3,8 @@
 Server-side client for the XpayZ API: checkout sessions, deposit addresses, payments, payouts and webhook signature
 checks. PHP 7.4 or later with the curl and json extensions. No other dependencies.
 
-## Install
-
-```sh
-composer require xpayz/xpayz-php
-```
-
-Without Composer: download this repository (or the zip from https://www.xpayz.com/docs#sdks) and
-`require 'xpayz-php/autoload.php';`.
-
-Version 0.1.0. Docs: https://www.xpayz.com/docs#sdks
+> Version 0.1.1, sandbox. Not yet on Packagist. Until it is, copy this folder into your project and
+> `require 'xpayz-php/autoload.php';` (or add it to Composer as a path repository).
 
 ## Start
 

@@ -20,8 +20,8 @@ namespace XpayZ;
  */
 class Client
 {
-    public const VERSION = '0.1.0';
-    public const DEFAULT_BASE = 'https://xpayz-client-ui.vercel.app';
+    public const VERSION = '0.1.1';
+    public const DEFAULT_BASE = 'https://www.xpayz.com';
 
     /** @var string */
     private $apiKey;
